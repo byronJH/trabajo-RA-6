@@ -1,0 +1,30 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MINI pokedex</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+<H1><STRONg>BUSCADOR POKÉMON</STRONg></H1>
+
+<form id="formulario">
+    <input type="text" id="nombre" placeholder="nombre de pokemon">
+
+    <input type="number" id="numero" placeholder="numero de pokedex">
+
+    <button type="submit">agregar</button>
+</form>
+
+<button onclick="ApiGo()"> cargar API</button>
+
+<div id="contenedor" class="basurero"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
